@@ -141,7 +141,7 @@ The following screenshot shows an example run of the Employee Management
 System, including record creation, displaying developer details,
 updating a salary, and exiting the program.
 
-![Employee Management System terminal output](output.webp)
+![Employee Management System terminal output](output.jpg)
 
 > Keep `output.webp` in the same folder as this `README.md` file so the
 > image displays correctly on GitHub or another Markdown viewer.
